@@ -61,15 +61,15 @@
 //! a separate plain integer (pinned from the staged fixture bytes:
 //! the three ASCII fixtures are Maya Y-up / Z-front / X-right and
 //! their `UpAxis = 1` / `FrontAxis = 2` / `CoordAxis = 0` values are
-//! mutually distinct and exhaust `{0, 1, 2}`). [`axis_from_ints`]
+//! mutually distinct and exhaust `{0, 1, 2}`). `axis_from_ints`
 //! implements that table, and `extract_global_settings` now sets
-//! [`Scene3D::up_axis`] / [`Scene3D::front_axis`] from the decoded
+//! [`Scene3D::up_axis`](oxideav_mesh3d::Scene3D::up_axis) / [`Scene3D::front_axis`](oxideav_mesh3d::Scene3D::front_axis) from the decoded
 //! `UpAxis` / `FrontAxis` pairs (an absent `*Sign` record defaults to
 //! `+1`, the only observed value). The FBX `FrontAxis` semantics are
 //! surfaced literally — the doc's *"which axis points towards the
 //! viewer"* — so a Maya export decodes as `front_axis = PosZ`. Axis
 //! ints outside the documented `{0, 1, 2}` table (or a sign outside
-//! `{+1, −1}`) leave the scene fields at the [`Scene3D::new`]
+//! `{+1, −1}`) leave the scene fields at the [`Scene3D::new`](oxideav_mesh3d::Scene3D::new)
 //! defaults; the raw ints always stay on `Scene3D::extras`. The §4a
 //! structural fact — the triple declares three *distinct* axes
 //! exhausting `{0, 1, 2}` — is enforced as a coherence guard:

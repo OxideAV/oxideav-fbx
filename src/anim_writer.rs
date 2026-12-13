@@ -30,7 +30,7 @@
 //!   target per keyframe). One `AnimationCurveNode` + one
 //!   `"d|DeformPercent"` curve is emitted **per morph-target slot**,
 //!   each OP-connected to the node's matching `BlendShapeChannel`
-//!   (emitted by [`crate::deformer_writer`], in target order) under
+//!   (emitted by `crate::deformer_writer`, in target order) under
 //!   the `"DeformPercent"` property name. Weights are the 0..1 mesh3d
 //!   blend factors; the wire curves carry 0..100 `DeformPercent`
 //!   percentages (× [`DEFORM_PERCENT_SCALE`] on the way out, the

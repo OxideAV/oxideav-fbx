@@ -44,7 +44,7 @@
 //!   back to the default `RrSs` for composition (the raw value is
 //!   already surfaced on `extras["fbx:inherit_type"]` by the decode
 //!   side, so nothing is lost).
-//! - A [`Transform::Matrix`] node (never produced by this crate's FBX
+//! - A [`Transform::Matrix`](oxideav_mesh3d::Transform::Matrix) node (never produced by this crate's FBX
 //!   decode, which always composes to `Trs`) has no rotation / scale
 //!   split, so it composes naively and contributes its linear part to
 //!   its children's inherited `P_S` block with an identity rotation.

@@ -54,7 +54,7 @@
 //! so every constructed value evaluates totally: no panic, no NaN
 //! from in-domain parameters. Out-of-domain parameters are clamped
 //! (`Open` / `Closed`) or wrapped (`Periodic`). Tessellation
-//! resolutions are capped ([`MAX_TESSELLATION_VERTICES`]) so a
+//! resolutions are capped ([`MAX_TESSELLATION_VERTICES`](crate::nurbs::MAX_TESSELLATION_VERTICES)) so a
 //! hostile resolution cannot balloon memory.
 
 use oxideav_mesh3d::{Error, Indices, Primitive, Result, Topology};

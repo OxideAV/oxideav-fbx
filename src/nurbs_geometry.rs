@@ -80,7 +80,7 @@
 //! [`oxideav_mesh3d::Primitive`] is the curve sampled as a
 //! `LineStrip` (`Open` / `Closed`) or `LineLoop` (`Periodic`), and the
 //! exact wire record set rides on that primitive's
-//! `extras[`[`NURBS_CURVE_KEY`]`]` so the encoder re-emits the
+//! `extras[`[`NURBS_CURVE_KEY`](crate::nurbs_geometry::NURBS_CURVE_KEY)`]` so the encoder re-emits the
 //! `NurbsCurve` element (not a polygon `Mesh`) byte-for-byte in value.
 //! [`FbxNurbsCurve::from_primitive`] reads the typed record back.
 

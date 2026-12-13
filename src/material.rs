@@ -73,7 +73,7 @@
 //!   OO-connected to the same `Model`, the full slot table lands on
 //!   `Primitive::extras["fbx:material_slots"]` (round 178) — the
 //!   per-corner indices into this table that
-//!   [`crate::geometry::pull_layer_material_slots`] stashes on
+//!   `crate::geometry::pull_layer_material_slots` stashes on
 //!   `Primitive::extras["fbx:face_material_slots"]` give a downstream
 //!   consumer everything it needs to split the primitive into one
 //!   per-material primitive without re-walking the FBX document.

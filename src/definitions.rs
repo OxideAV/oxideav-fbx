@@ -31,9 +31,9 @@
 //! two renderings of the identical node tree"* — so this single
 //! [`crate::binary::FbxNode`]-walker covers both front-ends.
 //!
-//! The decoded [`Definitions`] gives consumers two things:
+//! The decoded [`Definitions`](crate::definitions::Definitions) gives consumers two things:
 //!
-//! 1. The per-class **default property set** ([`Definitions::template_for`])
+//! 1. The per-class **default property set** ([`Definitions::template_for`](crate::definitions::Definitions::template_for))
 //!    that an object's own `Properties70` block overrides. Combined
 //!    with [`crate::properties70::PropertyMap::with_template_defaults`]
 //!    this resolves the *effective* property value for an object whose

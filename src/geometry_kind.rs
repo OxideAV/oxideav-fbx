@@ -24,7 +24,7 @@
 //! This module closes that hole the same way round 235 closed the
 //! analogous `NodeAttribute` "LimbNode" / "Null" hole: for every
 //! non-`Mesh`, non-`Shape` `Geometry` element that has an `OO`
-//! connection to a [`Model`], the owning Model's
+//! connection to a `Model`, the owning Model's
 //! [`oxideav_mesh3d::Node::extras`] gets a `"fbx:geometry_kind"` entry
 //! whose value is the §6 prop2 subtype string verbatim
 //! (`"NurbsCurve"`, `"NurbsSurface"`, `"Boundary"`,

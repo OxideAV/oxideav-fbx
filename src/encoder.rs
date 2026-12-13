@@ -1,4 +1,4 @@
-//! [`FbxEncoder`] — [`Scene3D`]-in, FBX bytes-out.
+//! [`FbxEncoder`] — [`Scene3D`](oxideav_mesh3d::Scene3D)-in, FBX bytes-out.
 //!
 //! The symmetric counterpart to [`crate::FbxDecoder`]. Builds a fresh
 //! [`crate::FbxDocument`] from the scene via

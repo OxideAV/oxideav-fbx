@@ -17,7 +17,7 @@
 //! `oxideav-mesh3d` has no curve or surface type, so such a geometry —
 //! with everything connected under it — becomes one
 //! [`oxideav_mesh3d::Mesh`] whose first primitive carries the whole
-//! record tree on `extras[`[`GEOMETRY_TREE_KEY`]`]`:
+//! record tree on `extras[`[`GEOMETRY_TREE_KEY`](crate::geometry_tree::GEOMETRY_TREE_KEY)`]`:
 //!
 //! ```json
 //! { "name": "trim01", "subtype": "TrimNurbsSurface",

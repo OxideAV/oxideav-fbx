@@ -26,7 +26,7 @@
 //! # What lands where
 //!
 //! For every `NodeAttribute` element whose subtype is `"LimbNode"` or
-//! `"Null"` and which has an `OO` connection to a [`Model`]:
+//! `"Null"` and which has an `OO` connection to a `Model`:
 //!
 //! - The owning `Model`'s [`oxideav_mesh3d::Node::extras`] gets a
 //!   `"fbx:node_attribute_kind"` entry whose value is the subtype

@@ -79,8 +79,8 @@
 //! ([`FbxProperty::I16`] / [`FbxProperty::I32`] / [`FbxProperty::I64`]
 //! / [`FbxProperty::F32`] / [`FbxProperty::F64`]); ASCII only has
 //! "integer" and "float" token shapes. A document carrying
-//! [`FbxProperty::I32(7)`] therefore round-trips back through the
-//! ASCII parser as [`FbxProperty::I64(7)`]. The
+//! [`FbxProperty::I32(7)`](crate::binary::FbxProperty::I32) therefore round-trips back through the
+//! ASCII parser as [`FbxProperty::I64(7)`](crate::binary::FbxProperty::I64). The
 //! `parse(write(parse(...)))` closure is well-defined because the
 //! second parse normalises both forms identically.
 //!

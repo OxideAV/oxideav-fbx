@@ -1,5 +1,5 @@
 //! `NodeAttribute` (subtype `"Light"` / `"Camera"`) surfacing onto
-//! [`Scene3D`].
+//! [`Scene3D`](oxideav_mesh3d::Scene3D).
 //!
 //! Per `docs/3d/fbx/fbx-binary-properties70.md` §6, fine-grained subtypes
 //! within an FBX `NodeAttribute` record are carried by the third
