@@ -473,7 +473,7 @@ fn blendshape_channels_decode_names_weights_and_full_weights() {
     assert_eq!(max_dz(1), 0.5, "K2 stored relative to K1");
     assert_eq!(max_dz(3), 0.5, "K4 stored relative to K2");
     let k3 = prim.targets[2].position.as_ref().unwrap();
-    assert!(k3.iter().any(|d| *d == [-0.5, 0.0, 0.0]));
+    assert!(k3.contains(&[-0.5, 0.0, 0.0]));
 }
 
 /// Locate a 32-bit-header node record by name in a v7400 file and
