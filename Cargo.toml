@@ -26,7 +26,7 @@ registry = ["dep:oxideav-core", "oxideav-mesh3d/registry"]
 [dependencies]
 # Optional under the `registry` feature so consumers can use the parser
 # API without pulling the framework dependency tree.
-oxideav-core = { version = "0.1", optional = true }
+oxideav-core = { version = "0.3", optional = true }
 # `oxideav-mesh3d` carries the typed Scene3D / Mesh / Primitive model
 # and the `Mesh3DDecoder` trait this crate implements. We disable its
 # default features and re-enable `registry` only when our own `registry`
